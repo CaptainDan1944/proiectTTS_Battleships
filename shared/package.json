@@ -1,0 +1,20 @@
+{
+  "name": "@naval/shared",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "sweep": "ts-node sweep.ts",
+    "train": "ts-node train.ts",
+    "llm": "ts-node llm.play.ts",
+    "smoke:yamamoto": "ts-node yamamoto.smoke.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.2"
+  }
+}

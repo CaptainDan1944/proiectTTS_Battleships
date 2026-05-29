@@ -1,0 +1,426 @@
+
+======================================================================
+SWEEP RUN  2026-05-29T13:06:56.989Z
+matches per type: 100   (seat A = bot under test)
+DEFAULT (committed) weights at start of run:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+=== SWEEP cruiser.closure  (default=3, 100 games/type) ===
+
+  --- cruiser.closure = 1 ---
+    vs Random                    A  34 | B  65 | draw  1 | annih  79/100 | avgRounds 30.6
+    vs default-Halsey            A  56 | B  43 | draw  1 | annih  98/100 | avgRounds 15.7
+    mirror (swept vs swept)      A  56 | B  44 | draw  0 | annih  99/100 | avgRounds 15.4
+    vs Nimitz                    A  46 | B  53 | draw  1 | annih  84/100 | avgRounds 24.5
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=1, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.closure = 2 ---
+    vs Random                    A  38 | B  62 | draw  0 | annih  72/100 | avgRounds 30.6
+    vs default-Halsey            A  56 | B  44 | draw  0 | annih 100/100 | avgRounds 15.5
+    mirror (swept vs swept)      A  54 | B  46 | draw  0 | annih  98/100 | avgRounds 16.4
+    vs Nimitz                    A  46 | B  54 | draw  0 | annih  72/100 | avgRounds 26.5
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=2, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.closure = 3 ---
+    vs Random                    A  36 | B  62 | draw  2 | annih  72/100 | avgRounds 31.0
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  27 | B  71 | draw  2 | annih  85/100 | avgRounds 22.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.closure = 4 ---
+    vs Random                    A  44 | B  55 | draw  1 | annih  79/100 | avgRounds 29.5
+    vs default-Halsey            A  49 | B  51 | draw  0 | annih  96/100 | avgRounds 16.5
+    mirror (swept vs swept)      A  48 | B  52 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  40 | B  59 | draw  1 | annih  87/100 | avgRounds 23.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=4, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.closure = 5 ---
+    vs Random                    A  33 | B  65 | draw  2 | annih  80/100 | avgRounds 28.0
+    vs default-Halsey            A  57 | B  43 | draw  0 | annih  99/100 | avgRounds 15.0
+    mirror (swept vs swept)      A  53 | B  47 | draw  0 | annih  99/100 | avgRounds 15.0
+    vs Nimitz                    A  40 | B  59 | draw  1 | annih  74/100 | avgRounds 25.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=5, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.closure = 6 ---
+    vs Random                    A  30 | B  68 | draw  2 | annih  71/100 | avgRounds 30.6
+    vs default-Halsey            A  46 | B  54 | draw  0 | annih  97/100 | avgRounds 16.4
+    mirror (swept vs swept)      A  61 | B  39 | draw  0 | annih  99/100 | avgRounds 16.1
+    vs Nimitz                    A  42 | B  56 | draw  2 | annih  85/100 | avgRounds 22.6
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=6, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+=== SWEEP battleship.closure  (default=3.5, 100 games/type) ===
+
+  --- battleship.closure = 2 ---
+    vs Random                    A  30 | B  68 | draw  2 | annih  79/100 | avgRounds 30.0
+    vs default-Halsey            A  46 | B  54 | draw  0 | annih  98/100 | avgRounds 15.9
+    mirror (swept vs swept)      A  43 | B  57 | draw  0 | annih  98/100 | avgRounds 16.3
+    vs Nimitz                    A  29 | B  71 | draw  0 | annih  80/100 | avgRounds 23.4
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=2, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- battleship.closure = 3.5 ---
+    vs Random                    A  36 | B  62 | draw  2 | annih  72/100 | avgRounds 31.0
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  27 | B  71 | draw  2 | annih  85/100 | avgRounds 22.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- battleship.closure = 5 ---
+    vs Random                    A  42 | B  56 | draw  2 | annih  76/100 | avgRounds 29.1
+    vs default-Halsey            A  61 | B  39 | draw  0 | annih  99/100 | avgRounds 15.1
+    mirror (swept vs swept)      A  62 | B  38 | draw  0 | annih  96/100 | avgRounds 14.4
+    vs Nimitz                    A  39 | B  59 | draw  2 | annih  78/100 | avgRounds 23.9
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- battleship.closure = 7 ---
+    vs Random                    A  53 | B  47 | draw  0 | annih  74/100 | avgRounds 27.5
+    vs default-Halsey            A  62 | B  38 | draw  0 | annih  97/100 | avgRounds 15.2
+    mirror (swept vs swept)      A  57 | B  43 | draw  0 | annih  98/100 | avgRounds 14.0
+    vs Nimitz                    A  47 | B  52 | draw  1 | annih  84/100 | avgRounds 22.6
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=7, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- battleship.closure = 9 ---
+    vs Random                    A  55 | B  45 | draw  0 | annih  68/100 | avgRounds 29.1
+    vs default-Halsey            A  66 | B  34 | draw  0 | annih  97/100 | avgRounds 14.7
+    mirror (swept vs swept)      A  56 | B  44 | draw  0 | annih  99/100 | avgRounds 13.0
+    vs Nimitz                    A  43 | B  57 | draw  0 | annih  87/100 | avgRounds 20.7
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=9, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+=== SWEEP destroyer.closure  (default=3, 100 games/type) ===
+
+  --- destroyer.closure = 1 ---
+    vs Random                    A  36 | B  63 | draw  1 | annih  71/100 | avgRounds 31.1
+    vs default-Halsey            A  55 | B  44 | draw  1 | annih  98/100 | avgRounds 16.0
+    mirror (swept vs swept)      A  54 | B  45 | draw  1 | annih  99/100 | avgRounds 15.7
+    vs Nimitz                    A  39 | B  59 | draw  2 | annih  80/100 | avgRounds 25.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=1, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- destroyer.closure = 2 ---
+    vs Random                    A  41 | B  59 | draw  0 | annih  69/100 | avgRounds 30.3
+    vs default-Halsey            A  56 | B  44 | draw  0 | annih  99/100 | avgRounds 16.2
+    mirror (swept vs swept)      A  57 | B  43 | draw  0 | annih  99/100 | avgRounds 16.1
+    vs Nimitz                    A  36 | B  63 | draw  1 | annih  82/100 | avgRounds 24.2
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=2, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- destroyer.closure = 3 ---
+    vs Random                    A  36 | B  62 | draw  2 | annih  72/100 | avgRounds 31.0
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  27 | B  71 | draw  2 | annih  85/100 | avgRounds 22.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- destroyer.closure = 4 ---
+    vs Random                    A  39 | B  60 | draw  1 | annih  71/100 | avgRounds 31.0
+    vs default-Halsey            A  41 | B  59 | draw  0 | annih 100/100 | avgRounds 15.2
+    mirror (swept vs swept)      A  50 | B  50 | draw  0 | annih  99/100 | avgRounds 15.3
+    vs Nimitz                    A  36 | B  61 | draw  3 | annih  80/100 | avgRounds 23.4
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=4, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- destroyer.closure = 5 ---
+    vs Random                    A  40 | B  57 | draw  3 | annih  80/100 | avgRounds 30.0
+    vs default-Halsey            A  50 | B  50 | draw  0 | annih  99/100 | avgRounds 16.0
+    mirror (swept vs swept)      A  52 | B  48 | draw  0 | annih  99/100 | avgRounds 14.8
+    vs Nimitz                    A  39 | B  58 | draw  3 | annih  81/100 | avgRounds 24.7
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=5, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+=== SWEEP cruiser.killNow  (default=2, 100 games/type) ===
+
+  --- cruiser.killNow = 1 ---
+    vs Random                    A  41 | B  56 | draw  3 | annih  66/100 | avgRounds 31.7
+    vs default-Halsey            A  48 | B  52 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  48 | B  52 | draw  0 | annih  98/100 | avgRounds 15.5
+    vs Nimitz                    A  25 | B  73 | draw  2 | annih  83/100 | avgRounds 22.4
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=1, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.killNow = 1.5 ---
+    vs Random                    A  36 | B  61 | draw  3 | annih  65/100 | avgRounds 31.7
+    vs default-Halsey            A  48 | B  52 | draw  0 | annih  98/100 | avgRounds 15.2
+    mirror (swept vs swept)      A  49 | B  51 | draw  0 | annih  98/100 | avgRounds 15.3
+    vs Nimitz                    A  27 | B  70 | draw  3 | annih  84/100 | avgRounds 22.6
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=1.5, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.killNow = 2 ---
+    vs Random                    A  36 | B  62 | draw  2 | annih  72/100 | avgRounds 31.0
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  27 | B  71 | draw  2 | annih  85/100 | avgRounds 22.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.killNow = 2.5 ---
+    vs Random                    A  37 | B  61 | draw  2 | annih  68/100 | avgRounds 31.4
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.5
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  25 | B  73 | draw  2 | annih  85/100 | avgRounds 22.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2.5, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.killNow = 3 ---
+    vs Random                    A  38 | B  60 | draw  2 | annih  73/100 | avgRounds 30.7
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.6
+    mirror (swept vs swept)      A  45 | B  55 | draw  0 | annih  99/100 | avgRounds 15.4
+    vs Nimitz                    A  24 | B  74 | draw  2 | annih  85/100 | avgRounds 22.0
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=3, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.killNow = 4 ---
+    vs Random                    A  30 | B  66 | draw  4 | annih  69/100 | avgRounds 31.0
+    vs default-Halsey            A  45 | B  55 | draw  0 | annih  99/100 | avgRounds 15.3
+    mirror (swept vs swept)      A  52 | B  48 | draw  0 | annih 100/100 | avgRounds 15.1
+    vs Nimitz                    A  23 | B  75 | draw  2 | annih  80/100 | avgRounds 23.0
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=4, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+=== SWEEP battleship.killNow  (default=2.5, 100 games/type) ===
+
+  --- battleship.killNow = 1.5 ---
+    vs Random                    A  36 | B  62 | draw  2 | annih  72/100 | avgRounds 31.0
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  27 | B  71 | draw  2 | annih  85/100 | avgRounds 22.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=1.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- battleship.killNow = 2 ---
+    vs Random                    A  36 | B  62 | draw  2 | annih  72/100 | avgRounds 31.0
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  27 | B  71 | draw  2 | annih  85/100 | avgRounds 22.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- battleship.killNow = 2.5 ---
+    vs Random                    A  36 | B  62 | draw  2 | annih  72/100 | avgRounds 31.0
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  27 | B  71 | draw  2 | annih  85/100 | avgRounds 22.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- battleship.killNow = 3 ---
+    vs Random                    A  36 | B  62 | draw  2 | annih  72/100 | avgRounds 31.0
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  27 | B  71 | draw  2 | annih  85/100 | avgRounds 22.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=3, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- battleship.killNow = 4 ---
+    vs Random                    A  36 | B  62 | draw  2 | annih  72/100 | avgRounds 31.0
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  27 | B  71 | draw  2 | annih  85/100 | avgRounds 22.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=4, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+=== SWEEP cruiser.tileDangerThreatened  (default=-1.2, 100 games/type) ===
+
+  --- cruiser.tileDangerThreatened = -0.4 ---
+    vs Random                    A  12 | B  88 | draw  0 | annih  88/100 | avgRounds 25.9
+    vs default-Halsey            A  33 | B  66 | draw  1 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  50 | B  50 | draw  0 | annih  96/100 | avgRounds 15.9
+    vs Nimitz                    A  25 | B  73 | draw  2 | annih  85/100 | avgRounds 22.4
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-0.4, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.tileDangerThreatened = -0.8 ---
+    vs Random                    A  14 | B  86 | draw  0 | annih  90/100 | avgRounds 26.4
+    vs default-Halsey            A  45 | B  55 | draw  0 | annih  98/100 | avgRounds 15.3
+    mirror (swept vs swept)      A  46 | B  54 | draw  0 | annih  99/100 | avgRounds 15.2
+    vs Nimitz                    A  28 | B  70 | draw  2 | annih  81/100 | avgRounds 22.6
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-0.8, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.tileDangerThreatened = -1.2 ---
+    vs Random                    A  36 | B  62 | draw  2 | annih  72/100 | avgRounds 31.0
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  27 | B  71 | draw  2 | annih  85/100 | avgRounds 22.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.tileDangerThreatened = -1.6 ---
+    vs Random                    A  54 | B  45 | draw  1 | annih  73/100 | avgRounds 32.3
+    vs default-Halsey            A  58 | B  42 | draw  0 | annih 100/100 | avgRounds 15.5
+    mirror (swept vs swept)      A  55 | B  45 | draw  0 | annih  98/100 | avgRounds 16.3
+    vs Nimitz                    A  38 | B  59 | draw  3 | annih  78/100 | avgRounds 24.8
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.6, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- cruiser.tileDangerThreatened = -2 ---
+    vs Random                    A  60 | B  38 | draw  2 | annih  65/100 | avgRounds 33.5
+    vs default-Halsey            A  75 | B  23 | draw  2 | annih  97/100 | avgRounds 16.2
+    mirror (swept vs swept)      A  45 | B  55 | draw  0 | annih  99/100 | avgRounds 17.5
+    vs Nimitz                    A  62 | B  36 | draw  2 | annih  70/100 | avgRounds 29.5
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+=== SWEEP battleship.tileDangerThreatened  (default=-0.8, 100 games/type) ===
+
+  --- battleship.tileDangerThreatened = -0.4 ---
+    vs Random                    A  43 | B  57 | draw  0 | annih  74/100 | avgRounds 30.3
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  45 | B  55 | draw  0 | annih  97/100 | avgRounds 15.5
+    vs Nimitz                    A  29 | B  68 | draw  3 | annih  85/100 | avgRounds 22.9
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.4, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- battleship.tileDangerThreatened = -0.8 ---
+    vs Random                    A  36 | B  62 | draw  2 | annih  72/100 | avgRounds 31.0
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  27 | B  71 | draw  2 | annih  85/100 | avgRounds 22.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- battleship.tileDangerThreatened = -1.2 ---
+    vs Random                    A  39 | B  60 | draw  1 | annih  73/100 | avgRounds 30.9
+    vs default-Halsey            A  45 | B  55 | draw  0 | annih  99/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  99/100 | avgRounds 15.7
+    vs Nimitz                    A  28 | B  68 | draw  4 | annih  81/100 | avgRounds 22.9
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-1.2, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- battleship.tileDangerThreatened = -1.6 ---
+    vs Random                    A  45 | B  54 | draw  1 | annih  74/100 | avgRounds 30.6
+    vs default-Halsey            A  50 | B  50 | draw  0 | annih  95/100 | avgRounds 16.7
+    mirror (swept vs swept)      A  52 | B  48 | draw  0 | annih  94/100 | avgRounds 17.5
+    vs Nimitz                    A  33 | B  66 | draw  1 | annih  82/100 | avgRounds 23.7
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-1.6, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+=== SWEEP destroyer.tileDangerThreatened  (default=-1.2, 100 games/type) ===
+
+  --- destroyer.tileDangerThreatened = -0.6 ---
+    vs Random                    A  40 | B  59 | draw  1 | annih  79/100 | avgRounds 29.1
+    vs default-Halsey            A  41 | B  59 | draw  0 | annih  99/100 | avgRounds 14.6
+    mirror (swept vs swept)      A  52 | B  48 | draw  0 | annih 100/100 | avgRounds 14.2
+    vs Nimitz                    A  41 | B  58 | draw  1 | annih  83/100 | avgRounds 23.4
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-0.6, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- destroyer.tileDangerThreatened = -1.2 ---
+    vs Random                    A  36 | B  62 | draw  2 | annih  72/100 | avgRounds 31.0
+    vs default-Halsey            A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    mirror (swept vs swept)      A  47 | B  53 | draw  0 | annih  98/100 | avgRounds 15.4
+    vs Nimitz                    A  27 | B  71 | draw  2 | annih  85/100 | avgRounds 22.3
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.2, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- destroyer.tileDangerThreatened = -1.8 ---
+    vs Random                    A  32 | B  64 | draw  4 | annih  68/100 | avgRounds 31.1
+    vs default-Halsey            A  53 | B  47 | draw  0 | annih 100/100 | avgRounds 16.2
+    mirror (swept vs swept)      A  50 | B  50 | draw  0 | annih  97/100 | avgRounds 16.6
+    vs Nimitz                    A  35 | B  65 | draw  0 | annih  84/100 | avgRounds 23.2
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-1.8, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+  --- destroyer.tileDangerThreatened = -2.4 ---
+    vs Random                    A  40 | B  60 | draw  0 | annih  62/100 | avgRounds 32.6
+    vs default-Halsey            A  50 | B  50 | draw  0 | annih 100/100 | avgRounds 15.7
+    mirror (swept vs swept)      A  56 | B  44 | draw  0 | annih  97/100 | avgRounds 17.7
+    vs Nimitz                    A  44 | B  54 | draw  2 | annih  83/100 | avgRounds 24.1
+  weights snapshot for this test:
+    destroyer: damageDealt=8, kills=5, viewExtension=0.8, tileDangerSafe=-0.05, tileDangerThreatened=-2.4, nextTurnSetup=1, closure=3, killNow=0.3, killSetup=0.15, spotAcquire=1.2, centerControl=1
+    cruiser: damageDealt=10, kills=5, viewExtension=0.4, tileDangerSafe=-0.3, tileDangerThreatened=-1.2, nextTurnSetup=3, closure=3, killNow=2, killSetup=1, spotAcquire=0.5, centerControl=0.7
+    battleship: damageDealt=12, kills=5, viewExtension=0.1, tileDangerSafe=-0.15, tileDangerThreatened=-0.8, nextTurnSetup=4, closure=3.5, killNow=2.5, killSetup=1.2, spotAcquire=0.1, centerControl=0.4
+
+(end of run — live weights restored to defaults)
