@@ -10,7 +10,7 @@
 	Se disting 3 tipuri de vapoare: Destroyer, Cruiser si Battleship, fiecare cu un anumit set de atribute: HP, Damage, raza vizuala, raza de atac, puncte de miscare per tura, initiativa. Initiativa este un atribut preluat din Heroes of Might and Magic, care ajuta la stabilirea ordinii in care unitatile isi efectueaza tura. Vapoarele cu initiativa mare actioneaza primele, urmate descrescator de celelalte. Fiecare vapor are proprietatile gandite astfel incat sa indeplineasca un rol.
 In cazul unei eventuale lansari pe piata, acest joc ar beneficia de un jucator AI autonom, fie in cazul unui playerbase insuficient la lansare, fie in cazul in care jucatorii devin prea rasfirati din cauza nivelului diferit de gameplay.
 
-	2. Provocarea
+2. Provocarea
 Provocarea consta in balansarea nevoii unui jucator AI bun sau, cel putin credibil, dar si a costurilor de procesare, avand in vedere ca jocul ar intra in categoria indie si nu ar beneficia de resurse extinse. Astfel, am incercat dezvoltarea atat a unui model rapid, care ia decizii doar in baza informatiilor pe care le are direct la dispozitie, dar si a unui model care consulta un knowledge base pentru a-si valida optiunile.
 	Fiecare din aceste modele are doua ‘personalitati’: una care foloseste doar informatii la care ar avea acces si un jucator uman (vede numai in raza vizuala a vapoarelor sale) si una omniscienta, care are in permanenta vizibilitate asupra intregii harti.
 
